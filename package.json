@@ -17,6 +17,6 @@
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
-    "prettier": "^3.5.0"
+    "prettier": "^3.10.1"
   }
 }
